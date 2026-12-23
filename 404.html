@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Bailey_82156 | 404 | No web page here</title>
+    <meta name="description" content="404 error. No web page found.">
+
+ <!-- Link to Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+
+/* ===== Navbar ===== */
+
+@layer components {
+
+    /* Navbar: logo on the left, links on the right. Below lg (1024px)
+       the links move into a drop-down menu, opened by the menu button. */
+    .site-nav {
+        @apply relative z-50 w-full;
+    }
+
+    /* "Sticky": add site-nav-sticky. The navbar stays at the top of
+       the screen as the page scrolls, with a shadow to lift it. */
+    .site-nav-sticky {
+        @apply sticky top-0 shadow-md;
+    }
+
+    .site-nav-bar {
+        @apply flex w-full items-center justify-between gap-8 px-8 py-4 md:px-12 xl:px-24;
+    }
+
+    /* Logo: 200 x 40 pixels */
+    .site-nav-logo {
+        @apply block shrink-0;
+    }
+
+    .site-nav-logo img {
+        @apply block h-10 w-auto;
+    }
+
+    /* Menu button: shown below lg only. The script swaps the
+       menu icon for a close icon while the menu is open. */
+    .site-nav-toggle {
+        @apply inline-flex size-11 cursor-pointer items-center justify-center rounded-md lg:hidden;
+    }
+
+    .site-nav-toggle svg {
+        @apply size-7;
+    }
+
+    .site-nav-icon-close,
+    .site-nav-open .site-nav-icon-open {
+        @apply hidden;
+    }
+
+    .site-nav-open .site-nav-icon-close {
+        @apply block;
+    }
+
+    /* Links. Below lg: a drop-down panel under the bar, shown when
+       the script adds site-nav-open to the nav. From lg: a row. */
+    .site-nav-menu {
+        @apply absolute inset-x-0 top-full hidden flex-col px-8 pt-2 pb-6 shadow-lg md:px-12 lg:static lg:flex lg:flex-row lg:items-center lg:gap-8 lg:p-0 lg:shadow-none;
+    }
+
+    .site-nav-open .site-nav-menu {
+        @apply flex;
+    }
+
+    .site-nav-link {
+        @apply block py-3 text-lg font-medium transition-colors lg:py-2 lg:text-lg;
+    }
+
+    /* The link to the page you are on: add aria-current="page" */
+    .site-nav-link[aria-current="page"] {
+        @apply font-semibold;
+    }
+
+    /* Last link as a button: its shape and colours are classes in the HTML */
+    .site-nav-button {
+        @apply mt-3 inline-flex items-center justify-center border-2 border-transparent px-5 py-2 text-base font-semibold transition-colors lg:mt-0;
+    }
+
+    .site-nav-toggle:focus-visible,
+    .site-nav-logo:focus-visible,
+    .site-nav-link:focus-visible,
+    .site-nav-button:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 4px;
+    }
+
+}
+
+/* ===== Hero ===== */
+
+@layer components {
+
+    .hero {
+        @apply flex w-full items-center px-8 py-16 md:px-12 md:py-14 xl:px-24;
+    }
+
+    .hero-content {
+        @apply w-full max-w-5xl xl:max-w-6xl;
+    }
+
+    .hero-min-height {
+        @apply min-h-[480px] md:min-h-[85vh];
+    }
+
+    .hero h1 {
+        @apply font-sans font-normal leading-[1.1] tracking-tight text-5xl md:text-6xl lg:text-8xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .hero h2 {
+        @apply mt-8 font-sans font-normal leading-snug text-2xl lg:text-3xl xl:text-4xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+}
+
+
+/* ===== Footer ===== */
+
+@layer components {
+
+    /* Footer: name, tagline, links and social icons, with a
+       copyright bar underneath. Centred unless site-footer-left
+       is added to the footer. */
+    .site-footer {
+        @apply w-full;
+    }
+
+    .site-footer-main {
+        @apply px-6 py-12 md:px-12 md:px-16;
+    }
+
+    .site-footer-inner {
+        @apply mx-auto flex w-full max-w-6xl flex-col items-center text-center;
+    }
+
+    .site-footer-left .site-footer-inner {
+        @apply items-start text-left;
+    }
+
+    .site-footer-name {
+        @apply font-normal leading-tight tracking-tight text-5xl lg:text-6xl;
+        overflow-wrap: anywhere;
+    }
+
+    .site-footer-tagline {
+        @apply mt-3 leading-snug text-2xl md:text-3xl lg:text-4xl;
+        overflow-wrap: anywhere;
+    }
+
+    /* Links: a list inside a nav, underlined in both states */
+    .site-footer-nav {
+        @apply mt-8;
+    }
+
+    .site-footer-links {
+        @apply flex flex-wrap justify-center gap-x-10 gap-y-3;
+    }
+
+    .site-footer-left .site-footer-links {
+        @apply justify-start;
+    }
+
+    .site-footer-link ￿￿￿
