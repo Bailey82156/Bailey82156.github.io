@@ -1,0 +1,14 @@
+{
+  "name": "Victor Bailey",
+  "short_name": "VB",
+  "icons": [
+    {
+      "src": "/websites/assets/img/vb-favicon-pack-light-blue/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#001d70",
+  "background_color": "#001d70",
+  "display": "standalone"
+}
