@@ -537,6 +537,107 @@ setTimeout(ldinsp, 0);
 }
 
     </style>
+<style id="ca3-emerald-colour-palette">
+  :root {
+    color-scheme: dark;
+
+    /* CA3 palette: Deep emerald */
+    --vb-bg: #101B19;
+    --vb-deep: #0B1411;
+    --vb-section: #192B27;
+    --vb-card: #29443B;
+    --vb-accent: #8BBFA5;
+    --vb-accent-hover: #B5D5C0;
+    --vb-border: #3B5A4C;
+    --vb-text: #E8F0E9;
+    --vb-muted: #C4D5C9;
+    --vb-dim: #9FB4A7;
+
+    /* Map the existing utility colours to the chosen palette. */
+    --color-slate-950: var(--vb-deep) !important;
+    --color-slate-900: var(--vb-bg) !important;
+    --color-slate-800: var(--vb-card) !important;
+    --color-slate-700: var(--vb-section) !important;
+    --color-slate-600: var(--vb-border) !important;
+    --color-slate-300: var(--vb-muted) !important;
+    --color-slate-200: #D8E5DC !important;
+    --color-slate-50: var(--vb-text) !important;
+
+    --color-sky-950: var(--vb-section) !important;
+    --color-sky-500: #6E9E83 !important;
+    --color-sky-300: var(--vb-accent) !important;
+    --color-sky-200: var(--vb-accent-hover) !important;
+    --color-sky-100: #D9E8DE !important;
+
+    --color-blue-400: var(--vb-accent) !important;
+    --color-blue-600: var(--vb-accent) !important;
+    --color-blue-700: var(--vb-accent) !important;
+    --color-blue-900: #6E9E83 !important;
+
+    --color-orange-500: var(--vb-accent) !important;
+    --color-orange-300: var(--vb-accent) !important;
+    --color-orange-200: var(--vb-accent-hover) !important;
+
+    --color-gray-50: var(--vb-text) !important;
+    --color-yellow-50: var(--vb-text) !important;
+    --color-white: var(--vb-text) !important;
+    --color-black: var(--vb-text) !important;
+  }
+
+  body {
+    background-color: var(--vb-bg) !important;
+    color: var(--vb-text);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline-color: var(--vb-accent) !important;
+  }
+
+  ::selection {
+    background: var(--vb-accent);
+    color: var(--vb-bg);
+  }
+
+  /* Keep the Store's bordered product cards visually separate. */
+  .four-col-card {
+    background-color: var(--vb-card) !important;
+    border-color: var(--vb-border) !important;
+  }
+
+  /* Contact form fields use a softer green surface against the dark section. */
+  .form-split-field {
+    background-color: var(--vb-card) !important;
+    color: var(--vb-text) !important;
+    border-color: var(--vb-border) !important;
+  }
+
+  .form-split-field::placeholder {
+    color: var(--vb-dim) !important;
+  }
+
+  /* The Legal & Privacy page has its own plain CSS rather than Tailwind utilities. */
+  body:has(> h1) {
+    background-color: var(--vb-bg) !important;
+    color: var(--vb-muted) !important;
+  }
+
+  body:has(> h1) h1,
+  body:has(> h1) h2 {
+    color: var(--vb-accent) !important;
+  }
+
+  body:has(> h1) p,
+  body:has(> h1) li {
+    color: var(--vb-muted) !important;
+  }
+
+  body:has(> h1) a {
+    color: var(--vb-accent) !important;
+  }
+</style>
 </head>
 
 <body>

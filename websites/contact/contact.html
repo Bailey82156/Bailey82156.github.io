@@ -283,6 +283,107 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/websites/assets/img/vb-favicon-pack-light-blue/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/websites/assets/img/vb-favicon-pack-light-blue/apple-touch-icon.png">
   <link rel="manifest" href="/websites/assets/img/vb-favicon-pack-light-blue/site.webmanifest">
+<style id="ca3-emerald-colour-palette">
+  :root {
+    color-scheme: dark;
+
+    /* CA3 palette: Deep emerald */
+    --vb-bg: #101B19;
+    --vb-deep: #0B1411;
+    --vb-section: #192B27;
+    --vb-card: #29443B;
+    --vb-accent: #8BBFA5;
+    --vb-accent-hover: #B5D5C0;
+    --vb-border: #3B5A4C;
+    --vb-text: #E8F0E9;
+    --vb-muted: #C4D5C9;
+    --vb-dim: #9FB4A7;
+
+    /* Map the existing utility colours to the chosen palette. */
+    --color-slate-950: var(--vb-deep) !important;
+    --color-slate-900: var(--vb-bg) !important;
+    --color-slate-800: var(--vb-card) !important;
+    --color-slate-700: var(--vb-section) !important;
+    --color-slate-600: var(--vb-border) !important;
+    --color-slate-300: var(--vb-muted) !important;
+    --color-slate-200: #D8E5DC !important;
+    --color-slate-50: var(--vb-text) !important;
+
+    --color-sky-950: var(--vb-section) !important;
+    --color-sky-500: #6E9E83 !important;
+    --color-sky-300: var(--vb-accent) !important;
+    --color-sky-200: var(--vb-accent-hover) !important;
+    --color-sky-100: #D9E8DE !important;
+
+    --color-blue-400: var(--vb-accent) !important;
+    --color-blue-600: var(--vb-accent) !important;
+    --color-blue-700: var(--vb-accent) !important;
+    --color-blue-900: #6E9E83 !important;
+
+    --color-orange-500: var(--vb-accent) !important;
+    --color-orange-300: var(--vb-accent) !important;
+    --color-orange-200: var(--vb-accent-hover) !important;
+
+    --color-gray-50: var(--vb-text) !important;
+    --color-yellow-50: var(--vb-text) !important;
+    --color-white: var(--vb-text) !important;
+    --color-black: var(--vb-text) !important;
+  }
+
+  body {
+    background-color: var(--vb-bg) !important;
+    color: var(--vb-text);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline-color: var(--vb-accent) !important;
+  }
+
+  ::selection {
+    background: var(--vb-accent);
+    color: var(--vb-bg);
+  }
+
+  /* Keep the Store's bordered product cards visually separate. */
+  .four-col-card {
+    background-color: var(--vb-card) !important;
+    border-color: var(--vb-border) !important;
+  }
+
+  /* Contact form fields use a softer green surface against the dark section. */
+  .form-split-field {
+    background-color: var(--vb-card) !important;
+    color: var(--vb-text) !important;
+    border-color: var(--vb-border) !important;
+  }
+
+  .form-split-field::placeholder {
+    color: var(--vb-dim) !important;
+  }
+
+  /* The Legal & Privacy page has its own plain CSS rather than Tailwind utilities. */
+  body:has(> h1) {
+    background-color: var(--vb-bg) !important;
+    color: var(--vb-muted) !important;
+  }
+
+  body:has(> h1) h1,
+  body:has(> h1) h2 {
+    color: var(--vb-accent) !important;
+  }
+
+  body:has(> h1) p,
+  body:has(> h1) li {
+    color: var(--vb-muted) !important;
+  }
+
+  body:has(> h1) a {
+    color: var(--vb-accent) !important;
+  }
+</style>
 </head>
 
 <body>
@@ -293,7 +394,7 @@
     <!-- Paste all sections below-->
 
 <!-- One-column section -->
-<section class="one-col one-col-centre bg-white">
+<section class="one-col one-col-centre bg-slate-900">
     <div class="one-col-content">
         <h2 class="text-black font-bold text-5xl md:text-6xl">Get in touch</h2>
         <p class="text-black text-2xl md:text-3xl">Have a project you would like to discuss? Let's make something great together! Email meat <a href="mailto:email@example.com?subject=Mail from my Personal Website" class="one-col-link text-blue-700 hover:text-blue-900">email@example.com</a> or use the form below to let me know a little more about your objectives and I'll get back to you.</p>
@@ -301,7 +402,7 @@
 </section>
 
 <!-- Form section -->
-<section class="form-split form-split-reverse bg-white">
+<section class="form-split form-split-reverse bg-sky-950">
     <div class="form-split-grid">
 
         <div class="form-split-text">
@@ -310,15 +411,15 @@
             <form id="email-form" method="post" action="https://formspree.io/f/mzerlvov" class="form-split-form">
                 <div class="form-split-row">
                     <label for="full_name" class="text-black">Full Name</label>
-                    <input type="text" name="full_name" id="full_name" autocomplete="name" required class="form-split-field border rounded-lg bg-white text-black border-slate-300 focus:outline-blue-600">
+                    <input type="text" name="full_name" id="full_name" autocomplete="name" required class="form-split-field border rounded-lg bg-slate-800 text-white border-slate-600 focus:outline-blue-600">
                 </div>
                 <div class="form-split-row">
                     <label for="email_address" class="text-black">Email</label>
-                    <input type="email" name="email_address" id="email_address" autocomplete="email" required class="form-split-field border rounded-lg bg-white text-black border-slate-300 focus:outline-blue-600">
+                    <input type="email" name="email_address" id="email_address" autocomplete="email" required class="form-split-field border rounded-lg bg-slate-800 text-white border-slate-600 focus:outline-blue-600">
                 </div>
                 <div class="form-split-row">
                     <label for="form_message" class="text-black">How can I help you?</label>
-                    <textarea name="form_message" id="form_message" rows="3" required class="form-split-field border rounded-lg bg-white text-black border-slate-300 focus:outline-blue-600"></textarea>
+                    <textarea name="form_message" id="form_message" rows="3" required class="form-split-field border rounded-lg bg-slate-800 text-white border-slate-600 focus:outline-blue-600"></textarea>
                 </div>
                 <div class="form-split-footer">
                     <button type="submit" class="form-split-button rounded-lg bg-slate-900 text-white hover:bg-slate-800">
