@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/map/0.9">
+
+    <!-- Home -->
+    <url>
+        <loc>https://bailey82156.github.io/</loc>
+    </url>
+
+    <!-- Main pages -->
+    <url>
+        <loc>https://bailey82156.github.io/websites/portfolio/index%20portfolio-2.html</loc>
+    </url>
+    <url>
+        <loc>https://bailey82156.github.io/websites/contact/contact.html</loc>
+    </url>
+    <url>
+        <loc>https://bailey82156.github.io/websites/store/</loc>
+    </url>
+
+    <!-- Portfolio projects -->
+    <url>
+        <loc>https://bailey82156.github.io/websites/portfolio/crypto-wallet/</loc>
+    </url>
+    <url>
+        <loc>https://bailey82156.github.io/websites/portfolio/fashion/</loc>
+    </url>
+    <url>
+        <loc>https://bailey82156.github.io/websites/portfolio/smoothies/</loc>
+    </url>
+    <url>
+        <loc>https://bailey82156.github.io/websites/portfolio/project-multi-column/</loc>
+    </url>
+    <url>
+        <loc>https://bailey82156.github.io/websites/portfolio2/project-hero/index-1.html</loc>
+    </url>
+
+    <!-- Privacy -->
+    <url>
+        <loc>https://bailey82156.github.io/websites/privacy.html</loc>
+    </url>
+
+  </urlset>
